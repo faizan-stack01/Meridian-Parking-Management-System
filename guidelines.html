@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parking Guidelines &amp; Operations Manual — Meridian Parking</title>
+    <meta
+      name="description"
+      content="Comprehensive Meridian Parking operations manual covering automated gate protocols, clearance dimension matrices, EV charging etiquette, safety compliance, and billing rules."
+    />
+    <meta property="og:title" content="Parking Guidelines & Operations Manual — Meridian Parking" />
+    <meta
+      property="og:description"
+      content="Review vehicle entry protocols, clearance limits, bay zoning, EV etiquette, and payment schedules at Meridian Parking."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS via CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom Architectural Stylesheets -->
+    <link rel="stylesheet" href="./css/guidelines.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top concierge-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="navbar-brand brand-lockup" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+            <span>Meridian Parking</span>
+          </a>
+
+          <button
+            class="navbar-toggler concierge-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavbar"
+            aria-controls="primaryNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end align-items-lg-center" id="primaryNavbar">
+            <ul class="navbar-nav concierge-nav me-lg-4">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="rates.html">Rates</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="facility.html">Facility</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="guidelines.html">Guidelines</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="inquiry.html">Inquiry</a>
+              </li>
+            </ul>
+            <a class="btn btn-brass btn-brass--sm" href="inquiry.html">Reserve a Slot</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Page Hero Banner -->
+      <section class="page-hero" aria-labelledby="guidelines-banner-heading">
+        <div class="page-hero__bg" aria-hidden="true">
+          <img
+            src="images/level_g_fleet_deck_1796471156917.jpg"
+            alt=""
+          />
+          <div class="page-hero__scrim"></div>
+        </div>
+        <div class="container">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb meridian-breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Guidelines Manual</li>
+            </ol>
+          </nav>
+          <span class="section-eyebrow">Facility Operations Manual</span>
+          <h1 id="guidelines-banner-heading">Parking Guidelines &amp; Concierge Standards</h1>
+          <p class="page-hero__lead">
+            Comprehensive operating protocols governing automated gate recognition, level clearances, EV charging,
+            vehicle preservation, and transparent tariff settlement across Meridian Parking.
+          </p>
+        </div>
+      </section>
+
+      <!-- Quick Reference Spec Strip -->
+      <section class="spec-strip" aria-label="Key facility operational limits">
+        <div class="container">
+          <div class="row g-3">
+            <div class="col-6 col-md-3">
+              <span class="spec-strip__label">Zone G Clearance</span>
+              <span class="spec-strip__value tabular-nums">3.20m Max</span>
+            </div>
+            <div class="col-6 col-md-3">
+              <span class="spec-strip__label">Levels B1 – B3 Clearance</span>
+              <span class="spec-strip__value tabular-nums">2.15m Max</span>
+            </div>
+            <div class="col-6 col-md-3">
+              <span class="spec-strip__label">Facility Speed Cap</span>
+              <span class="spec-strip__value tabular-nums">10 km/h (6 mph)</span>
+            </div>
+            <div class="col-6 col-md-3">
+              <span class="spec-strip__label">Drop-Off / Exit Grace</span>
+              <span class="spec-strip__value tabular-nums">15 min / 20 min</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guidelines Content + Sticky Sidebar TOC -->
+      <section class="section-pad band-light">
+        <div class="container">
+          <div class="row g-4 g-lg-5">
+            <!-- Sticky Sidebar TOC -->
+
+            <!-- Main Reading Column (max 800px) -->
+            <div class="col-12 col-lg-10 mx-auto">
+              <div class="guidelines-content">
+                <!-- 01. Rules & Conduct -->
+                <article id="rules" class="guideline-section">
+                  <div class="guideline-section__header">
+                    <div class="css-icon-frame" aria-hidden="true">
+                      <span class="css-icon-shield"></span>
+                    </div>
+                    <h2 class="guideline-section__title">01. Parking Rules &amp; Facility Conduct</h2>
+                  </div>
+                  <p>
+                    All drivers, chauffeurs, and fleet operators entering Meridian Parking agree to follow internal
+                    circulation rules so pedestrian paths, elevator vestibules, and emergency bays stay unobstructed at
+                    all hours.
+                  </p>
+                  <ol class="rule-list">
+                    <li>
+                      <strong>Speed Limit &amp; Pedestrian Right of Way</strong>
+                      <span class="rule-list__detail">
+                        Maintain a strict maximum speed of 10 km/h (6 mph) on all ramps and internal aisles. Yield
+                        immediately to pedestrians crossing marked lobby aprons.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Authorized Street-Legal Vehicles</strong>
+                      <span class="rule-list__detail">
+                        Only insured, roadworthy cars, motorcycles, and vans displaying legible front or rear
+                        registration plates may enter past the automated barriers.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Zero-Idling &amp; Clean Floor Standard</strong>
+                      <span class="rule-list__detail">
+                        Switch off engines within 60 seconds of parking. Mechanical repairs, fluid draining, or DIY
+                        washing outside the Level B3 detailing bay are prohibited.
+                      </span>
+                    </li>
+                  </ol>
+                </article>
+
+                <!-- 02. Entry & Exit Protocol -->
+                <article id="entry-exit" class="guideline-section">
+                  <div class="guideline-section__header">
+                    <div class="css-icon-frame" aria-hidden="true">
+                      <span class="css-icon-gate"></span>
+                    </div>
+                    <h2 class="guideline-section__title">02. Automated Entry &amp; Exit Protocol</h2>
+                  </div>
+                  <p>
+                    Dual-angle license plate recognition (LPR) replaces paper slips for everyday arrivals, while QR
+                    backup credentials remain available at every terminal pedestal.
+                  </p>
+                  <ol class="rule-list">
+                    <li>
+                      <strong>Gate Approach &amp; Optical Capture</strong>
+                      <span class="rule-list__detail">
+                        Pause smoothly over the illuminated induction loop for one second so dual cameras capture your
+                        registration plate and generate a four-angle entry condition log.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Automated Clearance Screening</strong>
+                      <span class="rule-list__detail">
+                        Overhead laser beams check vehicle height at the underground ramp portal. Any vehicle taller
+                        than 2.15m is routed automatically to Ground Level Zone G.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Settlement &amp; Express Barrier Release</strong>
+                      <span class="rule-list__detail">
+                        Pay at any heated lobby kiosk prior to returning to your vehicle, or tap a contactless card
+                        directly at the exit lane reader for instant barrier lift.
+                      </span>
+                    </li>
+                  </ol>
+                </article>
+
+                <!-- 03. Bay Zoning & Usage -->
+                <article id="slot-usage" class="guideline-section">
+                  <div class="guideline-section__header">
+                    <div class="css-icon-frame" aria-hidden="true">
+                      <span class="css-icon-bay"></span>
+                    </div>
+                    <h2 class="guideline-section__title">03. Bay Zoning &amp; Slot Usage</h2>
+                  </div>
+                  <p>
+                    Meridian segments vehicles by physical footprint so motorcycles, executive sedans, and commercial vans
+                    never compete for mismatched spaces.
+                  </p>
+                  <ol class="rule-list">
+                    <li>
+                      <strong>Observe Designated Vehicle Zones</strong>
+                      <span class="rule-list__detail">
+                        Motorcycles occupy Ground Zone M anchor bays; cars and SUVs use Levels B1–B3; executive vans
+                        and high-roof MPVs use Ground Zone G bays.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Center Within Floor Boundaries</strong>
+                      <span class="rule-list__detail">
+                        Align all wheels cleanly within the painted stall boundaries so ultrasonic ceiling beacons turn
+                        occupied and neighboring doors open safely.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Motorcycle Anchor &amp; Locker Protocol</strong>
+                      <span class="rule-list__detail">
+                        Loop personal chains or disc locks through the recessed steel shackles provided in Zone M, and
+                        register helmet locker codes at the concierge counter.
+                      </span>
+                    </li>
+                  </ol>
+                </article>
+
+                <!-- 04. Clearance & Dimension Matrix -->
+                <article id="clearance-matrix" class="guideline-section">
+                  <div class="guideline-section__header">
+                    <div class="css-icon-frame" aria-hidden="true">
+                      <span class="css-icon-lounge"></span>
+                    </div>
+                    <h2 class="guideline-section__title">04. Clearance &amp; Bay Dimension Matrix</h2>
+                  </div>
+                  <p>
+                    Verify your vehicle dimensions against the architectural limits below prior to arrival. Custom permits
+                    for oversized Sprinter or coach configurations can be arranged via the Inquiry Desk.
+                  </p>
+                  <div class="meridian-table-wrap table-responsive mt-3">
+                    <table class="table table-hover meridian-table">
+                      <thead>
+                        <tr>
+                          <th scope="col">Vehicle Class</th>
+                          <th scope="col">Assigned Deck</th>
+                          <th scope="col">Bay Dimensions</th>
+                          <th scope="col">Max Height</th>
+                          <th scope="col">Total Bays</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>Motorcycles</strong></td>
+                          <td>Ground Zone M</td>
+                          <td class="tabular-nums">1.40m × 2.60m</td>
+                          <td class="tabular-nums">3.20m</td>
+                          <td class="tabular-nums fw-semibold">65</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Cars &amp; Executive Sedans</strong></td>
+                          <td>Levels B1 &amp; B2</td>
+                          <td class="tabular-nums">2.80m × 5.50m</td>
+                          <td class="tabular-nums">2.15m</td>
+                          <td class="tabular-nums fw-semibold">260</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Collector &amp; Long-Stay Vault</strong></td>
+                          <td>Level B3</td>
+                          <td class="tabular-nums">3.00m × 5.80m</td>
+                          <td class="tabular-nums">2.15m</td>
+                          <td class="tabular-nums fw-semibold">50</td>
+                        </tr>
+                        <tr>
+                          <td><strong>Vans, MPVs &amp; Shuttles</strong></td>
+                          <td>Ground Zone G</td>
+                          <td class="tabular-nums">3.20m × 6.40m</td>
+                          <td class="tabular-nums">3.20m</td>
+                          <td class="tabular-nums fw-semibold">45</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </article>
+
+                <!-- 05. EV Charging & Preservation Etiquette -->
+                <article id="ev-detailing" class="guideline-section">
+                  <div class="guideline-section__header">
+                    <div class="css-icon-frame" aria-hidden="true">
+                      <span class="css-icon-bolt"></span>
+                    </div>
+                    <h2 class="guideline-section__title">05. EV Charging &amp; Preservation Etiquette</h2>
+                  </div>
+                  <p>
+                    To keep all 64 charging bays accessible to arriving electric drivers, Meridian enforces clear
+                    charging-session and valet relocation standards.
+                  </p>
+                  <ol class="rule-list">
+                    <li>
+                      <strong>Active Charging Requirement on 150 kW Stalls</strong>
+                      <span class="rule-list__detail">
+                        DC fast-charging bays on Level B2 are reserved strictly for vehicles actively drawing charge.
+                        Guests are notified via SMS or concierge desk 15 minutes before session completion.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Complimentary Valet Relocation</strong>
+                      <span class="rule-list__detail">
+                        Hand your key fob to the concierge desk when plugging in for overnight stays—our valet staff
+                        will automatically move your charged EV into a standard B1/B2 bay so no idle fee applies.
+                      </span>
+                    </li>
+                    <li>
+                      <strong>Concours Detailing &amp; Battery Tenders</strong>
+                      <span class="rule-list__detail">
+                        Multi-week Level B3 guests may authorize CTEK battery-tender connection and scheduled soft-water
+                        hand rinses on their inquiry reservation form.
+                      </span>
+                    </li>
+                  </ol>
+                </article>
+
+                <!-- 06. FAQs -->
+                <section id="faq" class="pt-2" aria-labelledby="faq-heading">
+                  <h2 id="faq-heading" class="guideline-section__title mb-4">06. FAQs</h2>
+                  <div class="accordion meridian-accordion" id="guidelinesFaqAccordion">
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="faqHeadingOne">
+                        <button
+                          class="accordion-button"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#faqCollapseOne"
+                          aria-expanded="true"
+                          aria-controls="faqCollapseOne"
+                        >
+                          What happens if the entry camera cannot read a muddy or damaged license plate?
+                        </button>
+                      </h3>
+                      <div
+                        id="faqCollapseOne"
+                        class="accordion-collapse collapse show"
+                        aria-labelledby="faqHeadingOne"
+                        data-bs-parent="#guidelinesFaqAccordion"
+                      >
+                        <div class="accordion-body">
+                          Press the concierge intercom button at the gate pedestal or tap &ldquo;Issue Backup QR
+                          Ticket&rdquo; on the screen. A concierge officer logs your registration manually and lifts the
+                          barrier within seconds.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="faqHeadingTwo">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#faqCollapseTwo"
+                          aria-expanded="false"
+                          aria-controls="faqCollapseTwo"
+                        >
+                          How long do I have to exit after paying at a lobby kiosk?
+                        </button>
+                      </h3>
+                      <div
+                        id="faqCollapseTwo"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="faqHeadingTwo"
+                        data-bs-parent="#guidelinesFaqAccordion"
+                      >
+                        <div class="accordion-body">
+                          Once payment settles at any elevator lobby kiosk, a 20-minute transit window allows unhurried
+                          walking and departure without accruing an additional hour.
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item">
+                      <h3 class="accordion-header" id="faqHeadingThree">
+                        <button
+                          class="accordion-button collapsed"
+                          type="button"
+                          data-bs-toggle="collapse"
+                          data-bs-target="#faqCollapseThree"
+                          aria-expanded="false"
+                          aria-controls="faqCollapseThree"
+                        >
+                          Are EV charging energy costs included in the hourly parking tariff?
+                        </button>
+                      </h3>
+                      <div
+                        id="faqCollapseThree"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="faqHeadingThree"
+                        data-bs-parent="#guidelinesFaqAccordion"
+                      >
+                        <div class="accordion-body">
+                          Electricity is itemized separately at Rs 70/kWh for 22 kW AC stalls and Rs 90/kWh for 150 kW
+                          DC fast charging, consolidated onto your single parking receipt at departure.
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Architectural Footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <a class="brand-lockup mb-3" href="index.html">
+              <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+              <span>Meridian Parking</span>
+            </a>
+            <p class="mt-2 mb-0">
+              Precision urban parking management and 24-hour concierge valet operations engineered for discerning
+              private motorists and commercial fleets.
+            </p>
+            <div class="footer-social" aria-label="Social channels">
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Concierge Desk on LinkedIn">IN</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking on Instagram">IG</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking Dispatch Updates">X</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-2">
+            <h2 class="footer-heading">Pages</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="rates.html">Rates &amp; Passes</a></li>
+              <li><a href="facility.html">Facility Directory</a></li>
+              <li><a href="guidelines.html">Guidelines Manual</a></li>
+              <li><a href="inquiry.html">Concierge Inquiry</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="footer-heading">Concierge Contact</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Address</span>
+                <span class="text-white">480 Meridian Plaza, Shahrah-e-Faisal, Karachi 75400</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">24/7 Valet Desk</span>
+                <a href="tel:+922135550194">+92 21 3555 0194</a>
+              </li>
+              <li>
+                <span class="footer-meta-label">Email</span>
+                <a href="mailto:concierge@meridianparking.com">concierge@meridianparking.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h2 class="footer-heading">Operating Schedule</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Vehicle Entry &amp; Exit</span>
+                <span class="text-white">Open 24 Hours · 365 Days</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Valet Reception</span>
+                <span class="text-white">24/7 Attendant Coverage</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Commercial Fleet Desk</span>
+                <span class="text-white">Mon – Sat · 06:00 – 22:00</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+          <span>&copy; 2026 Meridian Parking Management. All rights reserved.</span>
+          <span>Climate-Controlled Urban Valet &amp; Bay Operations</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle via CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
