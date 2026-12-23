@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meridian Parking — Luxury Urban Concierge Parking</title>
+    <meta
+      name="description"
+      content="Meridian Parking provides climate-controlled urban valet, automated license-plate entry, 150 kW EV supercharging, and transparent rates for cars, motorcycles, and vans."
+    />
+    <meta property="og:title" content="Meridian Parking — Luxury Urban Concierge Parking" />
+    <meta
+      property="og:description"
+      content="Private urban parking sanctuary with 24/7 valet concierge, wide climate-controlled bays, EV supercharging, and transparent tariffs."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS via CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom Architectural Stylesheets -->
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top concierge-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="navbar-brand brand-lockup" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+            <span>Meridian Parking</span>
+          </a>
+
+          <button
+            class="navbar-toggler concierge-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavbar"
+            aria-controls="primaryNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end align-items-lg-center" id="primaryNavbar">
+            <ul class="navbar-nav concierge-nav me-lg-4">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="rates.html">Rates</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="facility.html">Facility</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="guidelines.html">Guidelines</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="inquiry.html">Inquiry</a>
+              </li>
+            </ul>
+            <a class="btn btn-brass btn-brass--sm" href="inquiry.html">Reserve a Slot</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Crystal-Clear Hero Section -->
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            class="hero-media__img"
+            src="images/hero_parking_sanctuary_1796472816831.jpg"
+            alt=""
+          />
+          <div class="hero-media__scrim"></div>
+        </div>
+
+        <div class="container">
+          <div class="hero-content">
+            <span class="hero__eyebrow">Private Urban Mobility Sanctuary</span>
+            <h1 id="hero-heading" class="hero__title">
+              Park with Confidence. <span class="hero__title-accent">Drive Away</span> with Peace of Mind.
+            </h1>
+            <p class="hero__subtitle">
+              Four climate-controlled architectural levels built for executive sedans, touring motorcycles, and
+              high-clearance vans—backed by 24/7 uniformed valet concierge, 150 kW EV supercharging, and automated gate
+              verification.
+            </p>
+            <div class="hero__actions">
+              <button
+                type="button"
+                class="btn btn-brass"
+                data-bs-toggle="modal"
+                data-bs-target="#conciergeReserveModal"
+              >
+                Reserve a Slot
+              </button>
+              <a class="btn btn-brass-outline" href="rates.html">View Rates &amp; Passes</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="row g-4">
+              <div class="col-6 col-md-3">
+                <div class="hero-metric__value tabular-nums">420 Bays</div>
+                <div class="hero-metric__label">Across 4 Dedicated Levels</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="hero-metric__value tabular-nums">24 / 7</div>
+                <div class="hero-metric__label">Attended Valet &amp; Security</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="hero-metric__value tabular-nums">64 Stalls</div>
+                <div class="hero-metric__label">22 kW AC &amp; 150 kW DC EV</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="hero-metric__value tabular-nums">&lt; 3 min</div>
+                <div class="hero-metric__label">Average Valet Dispatch</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="d-none d-sm-block scroll-indicator" href="#arrival" aria-label="Scroll down to explore facility">
+          <span>Explore</span>
+          <span class="d-none d-sm-block scroll-indicator__chevron" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- 2. Editorial Arrival & Porte-Cochere Split (Limestone Light Band) -->
+      <section id="arrival" class="section-pad band-light" aria-labelledby="arrival-heading">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-stretch">
+            <div class="col-lg-6">
+              <div class="editorial-media-frame">
+                <img
+                  src="images/valet_porte_cochere_1796471154977.jpg"
+                  alt="Meridian Parking limestone porte-cochere arrival court and concierge reception desk"
+                />
+                <div class="editorial-media-caption">
+                  <div class="editorial-media-caption__title">North Porte-Cochere Arrival Court</div>
+                  <p class="editorial-media-caption__meta">480 Meridian Plaza, Shahrah-e-Faisal · Direct Elevator Vestibule</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex flex-column justify-content-center">
+              <span class="section-eyebrow">The Arrival Standard</span>
+              <h2 id="arrival-heading">Hospitality-Grade Reception from the Curb Inward</h2>
+              <p class="section-lead">
+                Designed alongside acoustic and lighting specialists, Meridian replaces narrow concrete ramps with honed
+                limestone portals, dual-lane approaches, and clear architectural wayfinding.
+              </p>
+              <div class="assurance-list mt-4">
+                <article class="assurance-box">
+                  <h3 class="assurance-box__title">Dual-Angle License Plate Recognition</h3>
+                  <p class="assurance-box__text">
+                    High-speed optical gates verify plate registration in under two seconds without paper tickets or
+                    window-down delays.
+                  </p>
+                </article>
+                <article class="assurance-box">
+                  <h3 class="assurance-box__title">Heated Elevator &amp; Luggage Vestibule</h3>
+                  <p class="assurance-box__text">
+                    Step directly from your bay into climate-regulated glass elevator lobbies staffed around the clock
+                    with complimentary luggage trolleys.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Featured Rate Cards (Pure White Band) -->
+      <section id="rates" class="section-pad-lg band-white" aria-labelledby="rates-heading">
+        <div class="container">
+          <div class="row align-items-end mb-5 g-3">
+            <div class="col-lg-8">
+              <span class="section-eyebrow">Transparent Tariffs</span>
+              <h2 id="rates-heading" class="mb-2">Dedicated Rates by Vehicle Class</h2>
+              <p class="section-lead mt-0">
+                Every bay includes full HD perimeter coverage, automated entry verification, and automatic 24-hour
+                billing caps.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn btn-slate-outline" href="rates.html">View Full Tariff Matrix &rarr;</a>
+            </div>
+          </div>
+
+          <div class="row g-4 align-items-stretch">
+            <!-- Motorcycle Tier -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card rate-card">
+                <div class="rate-card__media">
+                  <img
+                    src="images/parking_motorcycle_row_1796472615375.jpg"
+                    alt="Dedicated Meridian motorcycle parking bays with steel floor anchor loops"
+                  />
+                </div>
+                <div class="rate-card__top">
+                  <div class="rate-card__emblem" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="5.5" cy="16.5" r="3" />
+                      <circle cx="18.5" cy="16.5" r="3" />
+                      <path d="M8.5 16.5H13l3-6.5h-4l-2 3.5H6.5" />
+                      <path d="M15 7h3l1.5 3" />
+                    </svg>
+                  </div>
+                  <span class="rate-card__tag">Zone M · Ground Level</span>
+                </div>
+                <h3 class="rate-card__title">Motorcycles</h3>
+                <p class="rate-card__desc">Dry-floor anchor bays within direct sightline of the 24-hour concierge desk.</p>
+                <div class="rate-card__pricing">
+                  <div class="d-flex align-items-baseline">
+                    <span class="rate-card__amount tabular-nums">Rs 50</span>
+                    <span class="rate-card__unit">/ hour</span>
+                  </div>
+                  <div class="rate-card__daily tabular-nums">Daily Maximum: <strong>Rs 300</strong> per 24 hours</div>
+                </div>
+                <ul class="rate-card__features">
+                  <li>Hardened steel floor anchor rings</li>
+                  <li>Complimentary ventilated gear locker</li>
+                  <li>High-grip matte epoxy bay surfaces</li>
+                  <li>Dedicated bypass exit lane</li>
+                </ul>
+                <a class="btn btn-slate-outline w-100" href="inquiry.html">Reserve Motorcycle Bay</a>
+              </article>
+            </div>
+
+            <!-- Car Tier (Featured / Most Popular) -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card arch-card--featured rate-card">
+                <div class="rate-card__media">
+                  <img
+                    src="images/parking_cars_rows_1796472613774.jpg"
+                    alt="Wide numbered car parking bays with protective column guards inside Meridian Parking"
+                  />
+                </div>
+                <div class="rate-card__top">
+                  <div class="rate-card__emblem" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13" />
+                      <rect x="2.5" y="13" width="19" height="5" rx="1.5" />
+                      <circle cx="6.5" cy="18" r="1.5" />
+                      <circle cx="17.5" cy="18" r="1.5" />
+                    </svg>
+                  </div>
+                  <span class="rate-card__tag">Most Popular · Level B1/B2</span>
+                </div>
+                <h3 class="rate-card__title">Cars &amp; Sedans</h3>
+                <p class="rate-card__desc">Extra-wide bays engineered to eliminate door contact for sedans, coupes, and SUVs.</p>
+                <div class="rate-card__pricing">
+                  <div class="d-flex align-items-baseline">
+                    <span class="rate-card__amount tabular-nums">Rs 100</span>
+                    <span class="rate-card__unit">/ hour</span>
+                  </div>
+                  <div class="rate-card__daily tabular-nums">Daily Maximum: <strong>Rs 600</strong> per 24 hours</div>
+                </div>
+                <ul class="rate-card__features">
+                  <li>Extra-wide 2.8m × 5.5m cushioned bays</li>
+                  <li>Optional 22 kW &amp; 150 kW EV charging</li>
+                  <li>Automated license-plate entry &amp; exit</li>
+                  <li>Priority valet dispatch under 4 minutes</li>
+                </ul>
+                <a class="btn btn-brass w-100" href="inquiry.html">Reserve Car Bay</a>
+              </article>
+            </div>
+
+            <!-- Van Tier -->
+            <div class="col-12 col-md-12 col-lg-4">
+              <article class="card arch-card rate-card">
+                <div class="rate-card__media">
+                  <img
+                    src="images/vehicle_executive_van_1796470650092.jpg"
+                    alt="High-clearance Zone G parking bay accommodating executive vans and MPVs"
+                  />
+                </div>
+                <div class="rate-card__top">
+                  <div class="rate-card__emblem" aria-hidden="true">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M2 8.5A2.5 2.5 0 0 1 4.5 6h11.8a2 2 0 0 1 1.7.95L21 12v5.5a1.5 1.5 0 0 1-1.5 1.5H18" />
+                      <path d="M2 8.5V17.5A1.5 1.5 0 0 0 3.5 19H5" />
+                      <path d="M8.5 19h6.5" />
+                      <circle cx="6.75" cy="19" r="1.75" />
+                      <circle cx="16.5" cy="19" r="1.75" />
+                    </svg>
+                  </div>
+                  <span class="rate-card__tag">High Clearance · Zone G</span>
+                </div>
+                <h3 class="rate-card__title">Vans &amp; MPVs</h3>
+                <p class="rate-card__desc">High-clearance ground-deck bays built for executive shuttles and commercial vans.</p>
+                <div class="rate-card__pricing">
+                  <div class="d-flex align-items-baseline">
+                    <span class="rate-card__amount tabular-nums">Rs 150</span>
+                    <span class="rate-card__unit">/ hour</span>
+                  </div>
+                  <div class="rate-card__daily tabular-nums">Daily Maximum: <strong>Rs 900</strong> per 24 hours</div>
+                </div>
+                <ul class="rate-card__features">
+                  <li>3.2m vertical overhead clearance</li>
+                  <li>Wide 3.2m × 6.4m turning approach</li>
+                  <li>Step-free passenger loading apron</li>
+                  <li>Consolidated monthly fleet invoicing</li>
+                </ul>
+                <a class="btn btn-slate-outline w-100" href="inquiry.html">Reserve Van Bay</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Facility Highlights & Infrastructure (Limestone Band) -->
+      <section id="services" class="section-pad band-light" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="row align-items-end mb-5 g-3">
+            <div class="col-lg-8">
+              <span class="section-eyebrow">Facility Infrastructure</span>
+              <h2 id="services-heading" class="mb-2">Engineered for Vehicle Preservation &amp; Fast Dispatch</h2>
+              <p class="section-lead mt-0">
+                Six core operational services run continuously across all four decks, paired with high-speed EV
+                charging and enclosed detailing studios.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a class="btn btn-slate-outline" href="facility.html">Explore 4-Level Facility &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Top 2 Featured Photo Cards -->
+          <div class="row g-4 mb-4">
+            <div class="col-12 col-lg-6">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/ev_charging_lounge_1796471156131.jpg"
+                    alt="Electric luxury coupe plugged into a brushed bronze EV charging pedestal at Meridian Parking"
+                  />
+                </div>
+                <div class="photo-feature-card__body">
+                  <span class="section-eyebrow">Electrification · Level B2</span>
+                  <h3>High-Speed EV Charging Network</h3>
+                  <p class="mb-0">
+                    64 dedicated EV stalls combine 22 kW AC overnight posts with 150 kW DC fast chargers, load-balanced
+                    across levels B1 and B2 with itemized kWh billing on exit.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/detailing_care_bay_1796471156729.jpg"
+                    alt="Dark metallic grand tourer inside Meridian Parking enclosed climate-controlled detailing studio"
+                  />
+                </div>
+                <div class="photo-feature-card__body">
+                  <span class="section-eyebrow">Preservation · Level B3</span>
+                  <h3>Climate Storage &amp; Concours Care</h3>
+                  <p class="mb-0">
+                    Long-stay vehicles and collector automobiles enjoy dehumidified storage, battery-tender support, and
+                    on-demand hand-wash detailing prior to valet dispatch.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- 4-Card Parking Operations Visual Strip -->
+          <div class="row g-4 mb-4">
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/parking_entry_gate_lpr_1796472613632.jpg"
+                    alt="Automated parking garage entry gate with license plate recognition camera and bay count board"
+                  />
+                </div>
+                <div class="photo-feature-card__body p-4">
+                  <span class="section-eyebrow">Entry Arch</span>
+                  <h3 class="h5 mb-2">LPR Barrier &amp; Bay Counter</h3>
+                  <p class="small mb-0">Live stall counts per level paired with automatic plate capture on arrival.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/parking_bay_guidance_lights_1796472613565.jpg"
+                    alt="Parking aisle with overhead green ultrasonic bay availability sensors and numbered slots"
+                  />
+                </div>
+                <div class="photo-feature-card__body p-4">
+                  <span class="section-eyebrow">Slot Guidance</span>
+                  <h3 class="h5 mb-2">Overhead Bay Beacons</h3>
+                  <p class="small mb-0">Green ceiling indicators route motorists straight to open numbered bays.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/parking_payment_kiosk_1796472614438.jpg"
+                    alt="Automated contactless parking payment kiosk inside travertine elevator lobby"
+                  />
+                </div>
+                <div class="photo-feature-card__body p-4">
+                  <span class="section-eyebrow">Lobby Checkout</span>
+                  <h3 class="h5 mb-2">Contactless Pay Stations</h3>
+                  <p class="small mb-0">Instant card and mobile tap settlement before walking back to your bay.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+              <article class="card arch-card photo-feature-card">
+                <div class="photo-feature-card__media">
+                  <img
+                    src="images/parking_valet_handover_1796472615976.jpg"
+                    alt="Uniformed valet attendant welcoming arriving guest beside sedan in covered reception lane"
+                  />
+                </div>
+                <div class="photo-feature-card__body p-4">
+                  <span class="section-eyebrow">Curbside Valet</span>
+                  <h3 class="h5 mb-2">Attendant Handover</h3>
+                  <p class="small mb-0">24-hour gloved valet reception and heated departure staging at the curb.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- 6 Core Service Cards -->
+          <div class="row g-4">
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-shield"></span>
+                </div>
+                <h3 class="highlight-card__title">24/7 Surveillance</h3>
+                <p class="highlight-card__text">
+                  180+ low-light 4K perimeter cameras continuously monitored by on-site personnel across every ramp and
+                  elevator corridor.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-gate"></span>
+                </div>
+                <h3 class="highlight-card__title">Automated Entry</h3>
+                <p class="highlight-card__text">
+                  Dual-angle license plate recognition lifts entry barriers in under two seconds while archiving exact
+                  entry timestamps.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-bay"></span>
+                </div>
+                <h3 class="highlight-card__title">Secure Wide Slots</h3>
+                <p class="highlight-card__text">
+                  Generous 2.8m and 3.2m architectural bays lined with impact guards keep neighboring doors clear of
+                  your panels.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-radar"></span>
+                </div>
+                <h3 class="highlight-card__title">Real-Time Guidance</h3>
+                <p class="highlight-card__text">
+                  Overhead ultrasonic bay sensors and warm architectural beacons guide drivers straight to open stalls
+                  without circling.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-valet"></span>
+                </div>
+                <h3 class="highlight-card__title">Valet Dispatch</h3>
+                <p class="highlight-card__text">
+                  Uniformed concierge attendants receive vehicles at the porte-cochere and stage departures in heated
+                  collection lanes.
+                </p>
+              </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card arch-card highlight-card">
+                <div class="css-icon-frame" aria-hidden="true">
+                  <span class="css-icon-lounge"></span>
+                </div>
+                <h3 class="highlight-card__title">Chauffeur &amp; Guest Lounge</h3>
+                <p class="highlight-card__text">
+                  Complimentary ground-level waiting suite with acoustic privacy, espresso service, Wi-Fi, and live bay
+                  dispatch notices.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Command Hub & Guest Lounge (Deep Slate Architectural Band) -->
+      <section id="assurances" class="section-pad band-dark" aria-labelledby="assurances-heading">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-center mb-5">
+            <div class="col-lg-5">
+              <span class="section-eyebrow">Command &amp; Hospitality</span>
+              <h2 id="assurances-heading">Auditable Security Paired with Quiet Guest Comfort</h2>
+              <p class="section-lead">
+                Our walnut-paneled Valet Dispatch Hub oversees every key vault and security feed while drivers and
+                chauffeurs relax in our private ground-floor waiting suite.
+              </p>
+              <div class="row g-4 mt-3">
+                <div class="col-6">
+                  <div class="hero-metric__value tabular-nums">99.8%</div>
+                  <div class="hero-metric__label">On-Time Valet Dispatch</div>
+                </div>
+                <div class="col-6">
+                  <div class="hero-metric__value tabular-nums">30 Days</div>
+                  <div class="hero-metric__label">Encrypted HD Gate Logs</div>
+                </div>
+              </div>
+              <div class="mt-4 pt-2">
+                <a class="btn btn-brass" href="guidelines.html">Read Facility Handbook</a>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="row g-4">
+                <div class="col-12 col-md-6">
+                  <div class="editorial-media-frame">
+                    <img
+                      src="images/security_control_hub_1796471155353.jpg"
+                      alt="Meridian Parking concierge security and valet dispatch desk"
+                    />
+                    <div class="editorial-media-caption">
+                      <div class="editorial-media-caption__title">Valet Dispatch &amp; Key Vault</div>
+                      <p class="editorial-media-caption__meta">24/7 Attendant Supervision</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="editorial-media-frame">
+                    <img
+                      src="images/lounge_waiting_suite_1796471156692.jpg"
+                      alt="Private chauffeur and guest arrival lounge with leather seating and warm sconces"
+                    />
+                    <div class="editorial-media-caption">
+                      <div class="editorial-media-caption__title">Chauffeur &amp; Guest Lounge</div>
+                      <p class="editorial-media-caption__meta">Complimentary for Pass Holders</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Assurance Boxes -->
+          <div class="row g-4">
+            <div class="col-12 col-lg-4">
+              <article class="assurance-box h-100">
+                <h3 class="assurance-box__title">Digital Gate Inspection</h3>
+                <p class="assurance-box__text">
+                  Four-angle arrival imaging records every car, motorcycle, and van entering the facility for complete
+                  collection accountability.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-lg-4">
+              <article class="assurance-box h-100">
+                <h3 class="assurance-box__title">Climate &amp; Humidity Control</h3>
+                <p class="assurance-box__text">
+                  Automated air handling preserves leather upholstery, ceramic finishes, and sensitive battery systems
+                  across seasonal extremes.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-lg-4">
+              <article class="assurance-box h-100">
+                <h3 class="assurance-box__title">Capped Predictable Billing</h3>
+                <p class="assurance-box__text">
+                  15-minute complimentary drop-off grace window, automatic 24-hour tariff caps, and instant itemized
+                  digital receipts.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Client & Corporate Fleet Testimonials (Limestone Band) -->
+      <section class="section-pad-lg band-light" aria-labelledby="testimonials-heading">
+        <div class="container">
+          <header class="section-header section-header--center">
+            <span class="section-eyebrow">Verified Client Accounts</span>
+            <h2 id="testimonials-heading">Trusted by Private Drivers &amp; Executive Fleets</h2>
+          </header>
+
+          <div class="row g-4">
+            <div class="col-12 col-lg-4">
+              <article class="card arch-card testimonial-card">
+                <p class="testimonial-card__quote">
+                  &ldquo;Moving our six executive Mercedes V-Class vans to Zone G eliminated ramp clearance headaches and
+                  trimmed morning dispatch delays by 18 minutes per route.&rdquo;
+                </p>
+                <div>
+                  <div class="testimonial-card__author">Henrik Lindqvist</div>
+                  <div class="testimonial-card__role">Fleet Operations Director, Northstar Chauffeur Group</div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <article class="card arch-card testimonial-card">
+                <p class="testimonial-card__quote">
+                  &ldquo;The 2.8-meter wide bays on B1 and reliable 150 kW charging pedestals make Meridian the only
+                  downtown garage where I leave my Taycan overnight without hesitation.&rdquo;
+                </p>
+                <div>
+                  <div class="testimonial-card__author">Claire Vance-Sterling</div>
+                  <div class="testimonial-card__role">Managing Partner, Vance Architectural Advisors</div>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <article class="card arch-card testimonial-card">
+                <p class="testimonial-card__quote">
+                  &ldquo;Having recessed floor anchors right next to the 24-hour concierge booth and a dry locker for
+                  my touring gear completely changed my daily city commute.&rdquo;
+                </p>
+                <div>
+                  <div class="testimonial-card__author">Darius K. Thorne</div>
+                  <div class="testimonial-card__role">Senior Surgical Consultant, St. Jude Medical Tower</div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Architectural Footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <a class="brand-lockup mb-3" href="index.html">
+              <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+              <span>Meridian Parking</span>
+            </a>
+            <p class="mt-2 mb-0">
+              Precision urban parking management and 24-hour concierge valet operations engineered for discerning
+              private motorists and commercial fleets.
+            </p>
+            <div class="footer-social" aria-label="Social channels">
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Concierge Desk on LinkedIn">IN</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking on Instagram">IG</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking Dispatch Updates">X</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-2">
+            <h2 class="footer-heading">Pages</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="rates.html">Rates &amp; Passes</a></li>
+              <li><a href="facility.html">Facility Directory</a></li>
+              <li><a href="guidelines.html">Guidelines Manual</a></li>
+              <li><a href="inquiry.html">Concierge Inquiry</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="footer-heading">Concierge Contact</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Address</span>
+                <span class="text-white">480 Meridian Plaza, Shahrah-e-Faisal, Karachi 75400</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">24/7 Valet Desk</span>
+                <a href="tel:+922135550194">+92 21 3555 0194</a>
+              </li>
+              <li>
+                <span class="footer-meta-label">Email</span>
+                <a href="mailto:concierge@meridianparking.com">concierge@meridianparking.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h2 class="footer-heading">Operating Schedule</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Vehicle Entry &amp; Exit</span>
+                <span class="text-white">Open 24 Hours · 365 Days</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Valet Reception</span>
+                <span class="text-white">24/7 Attendant Coverage</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Commercial Fleet Desk</span>
+                <span class="text-white">Mon – Sat · 06:00 – 22:00</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+          <span>&copy; 2026 Meridian Parking Management. All rights reserved.</span>
+          <span>Climate-Controlled Urban Valet &amp; Bay Operations</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Customized Bootstrap Modal -->
+    <div
+      class="modal fade meridian-modal"
+      id="conciergeReserveModal"
+      tabindex="-1"
+      aria-labelledby="conciergeReserveModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title" id="conciergeReserveModalLabel">Concierge Slot Reservation</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p class="mb-3">
+              Select your preferred arrival protocol below or submit a guaranteed bay request with your vehicle
+              registration plate.
+            </p>
+            <div class="callout-box mb-3">
+              <div class="callout-box__title">Immediate Drive-Up Entry</div>
+              <p class="small">
+                Drive straight to the North Porte-Cochere. Optical LPR cameras automatically assign a zone-matched bay
+                upon gate approach with no paper ticket needed.
+              </p>
+            </div>
+            <div class="callout-box">
+              <div class="callout-box__title">Reserved EV, Van &amp; Monthly Holds</div>
+              <p class="small">
+                For 150 kW EV charging stalls, 3.2m van bays on Zone G, or multi-day preservation vaults on B3, submit
+                an inquiry to lock in your bay.
+              </p>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-slate-outline btn-brass--sm" data-bs-dismiss="modal">Close</button>
+            <a class="btn btn-brass btn-brass--sm" href="inquiry.html">Proceed to Inquiry Form</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle via CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
