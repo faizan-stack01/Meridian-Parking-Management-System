@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Concierge Inquiry &amp; Bay Reservation — Meridian Parking</title>
+    <meta
+      name="description"
+      content="Submit a parking slot reservation request, EV charger hold, van clearance permit, or monthly corporate pass inquiry to Meridian Parking."
+    />
+    <meta property="og:title" content="Concierge Inquiry & Bay Reservation — Meridian Parking" />
+    <meta
+      property="og:description"
+      content="Connect directly with Meridian Parking concierge operations for guaranteed bay holds, EV stalls, and fleet management."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS via CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Custom Architectural Stylesheets -->
+    <link rel="stylesheet" href="./css/inquiry.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top concierge-navbar" aria-label="Primary navigation">
+        <div class="container">
+          <a class="navbar-brand brand-lockup" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+            <span>Meridian Parking</span>
+          </a>
+
+          <button
+            class="navbar-toggler concierge-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primaryNavbar"
+            aria-controls="primaryNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+            <span class="concierge-toggler__bar"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-end align-items-lg-center" id="primaryNavbar">
+            <ul class="navbar-nav concierge-nav me-lg-4">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="rates.html">Rates</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="facility.html">Facility</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="guidelines.html">Guidelines</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="inquiry.html">Inquiry</a>
+              </li>
+            </ul>
+            <a class="btn btn-brass btn-brass--sm" href="rates.html">View Rates</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="inquiry-section band-light" aria-labelledby="inquiry-heading">
+        <div class="container">
+          <nav aria-label="Breadcrumb">
+            <ol class="breadcrumb meridian-breadcrumb meridian-breadcrumb--light">
+              <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Concierge Inquiry</li>
+            </ol>
+          </nav>
+
+          <div class="row g-4 align-items-stretch mb-5">
+            <!-- Left Concierge Info Panel -->
+            <div class="col-12 col-lg-5">
+              <aside class="inquiry-info-panel">
+                <div>
+                  <span class="section-eyebrow">24/7 Concierge Support</span>
+                  <h1 id="inquiry-heading" class="inquiry-info-panel__title">
+                    Concierge Desk &amp; Slot Inquiries
+                  </h1>
+                  <p class="inquiry-info-panel__lead">
+                    Arrange guaranteed bay holds, high-clearance van access, EV fast-charging reservations, or monthly
+                    corporate passes directly with our on-site operations team.
+                  </p>
+
+                  <div class="row g-3 mb-4">
+                    <div class="col-6">
+                      <div class="inquiry-lounge-preview mb-0">
+                        <img
+                          src="images/parking_valet_handover_1796472615976.jpg"
+                          alt="Uniformed valet attendant greeting arriving motorist beside sedan"
+                        />
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="inquiry-lounge-preview mb-0">
+                        <img
+                          src="images/lounge_waiting_suite_1796471156692.jpg"
+                          alt="Meridian Parking private chauffeur and guest arrival lounge"
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="concierge-details">
+                    <div>
+                      <span class="concierge-detail__label">Direct Dispatch Phone</span>
+                      <span class="concierge-detail__value">
+                        <a href="tel:+922135550194">+92 21 3555 0194</a>
+                      </span>
+                    </div>
+                    <div>
+                      <span class="concierge-detail__label">Concierge Email</span>
+                      <span class="concierge-detail__value">
+                        <a href="mailto:concierge@meridianparking.com">concierge@meridianparking.com</a>
+                      </span>
+                    </div>
+                    <div>
+                      <span class="concierge-detail__label">Facility Entrance</span>
+                      <span class="concierge-detail__value">480 Meridian Plaza, Shahrah-e-Faisal, Karachi 75400, North Porte-Cochere</span>
+                    </div>
+                    <div>
+                      <span class="concierge-detail__label">Operating Hours</span>
+                      <span class="concierge-detail__value">24 Hours Daily · 365 Days a Year</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <ul class="trust-assurances">
+                    <li>Guaranteed bay assignment confirmed within 2 hours</li>
+                    <li>Dedicated EV &amp; 3.2m van clearance coordination</li>
+                    <li>Transparent hourly and 24-hour capped billing</li>
+                    <li>Complimentary private lounge access for pass holders</li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+
+            <!-- Right Crisp White Inquiry Form Panel -->
+            <div class="col-12 col-lg-7">
+              <div class="inquiry-form-panel">
+                <!-- Pure CSS Target Confirmation Banner -->
+                <div id="submitted" class="submission-confirmation" role="status" aria-live="polite">
+                  <div class="submission-confirmation__title">Inquiry Validated for Concierge Review</div>
+                  <p class="submission-confirmation__text">
+                    Your contact and vehicle registration details passed validation checks. Once connected to your
+                    backend dispatch system, this form routes directly to the Meridian concierge desk.
+                  </p>
+                </div>
+
+                <h2 class="inquiry-form__heading">Submit a Parking or Reservation Inquiry</h2>
+                <p class="inquiry-form__sub">
+                  Fields marked with <span class="required-star">*</span> are required for gate and bay verification.
+                </p>
+
+                <form action="inquiry.html#submitted" method="get">
+                  <div class="row g-3">
+                    <!-- 1. Full Name (Floating Label) -->
+                    <div class="col-12">
+                      <div class="form-floating meridian-floating">
+                        <input
+                          type="text"
+                          class="form-control meridian-control"
+                          id="fullName"
+                          name="full_name"
+                          placeholder="Ahmed Khan"
+                          minlength="2"
+                          required
+                        />
+                        <label for="fullName">Full Name <span class="required-star">*</span></label>
+                        <span class="validation-msg">Please enter your full name (at least 2 characters).</span>
+                      </div>
+                    </div>
+
+                    <!-- 2. Email Address -->
+                    <div class="col-12 col-md-6">
+                      <label for="emailAddress" class="meridian-label">
+                        Email Address <span class="required-star">*</span>
+                      </label>
+                      <input
+                        type="email"
+                        class="form-control meridian-control"
+                        id="emailAddress"
+                        name="email"
+                        placeholder="driver@company.com"
+                        required
+                      />
+                      <span class="validation-msg">Enter a valid email address (e.g. name@domain.com).</span>
+                    </div>
+
+                    <!-- 3. Contact Number -->
+                    <div class="col-12 col-md-6">
+                      <label for="contactNumber" class="meridian-label">
+                        Contact Number <span class="required-star">*</span>
+                      </label>
+                      <input
+                        type="tel"
+                        class="form-control meridian-control"
+                        id="contactNumber"
+                        name="phone"
+                        placeholder="+92 300 1234567"
+                        pattern="[0-9+\-\s()]{7,20}"
+                        required
+                      />
+                      <span class="validation-msg">Enter a valid contact number (7 to 20 digits).</span>
+                    </div>
+
+                    <!-- 4. Vehicle Type -->
+                    <div class="col-12 col-md-6">
+                      <label for="vehicleType" class="meridian-label">
+                        Vehicle Type <span class="required-star">*</span>
+                      </label>
+                      <select class="form-select meridian-select" id="vehicleType" name="vehicle_type" required>
+                        <option value="" selected disabled>Select vehicle class</option>
+                        <option value="car">Car / Executive Sedan (Rs 100/hr · Rs 600 cap)</option>
+                        <option value="motorcycle">Motorcycle (Rs 50/hr · Rs 300 cap)</option>
+                        <option value="van">Van / MPV (Rs 150/hr · Rs 900 cap)</option>
+                      </select>
+                      <span class="validation-msg">Please select your vehicle class.</span>
+                    </div>
+
+                    <!-- 5. Vehicle Registration Number -->
+                    <div class="col-12 col-md-6">
+                      <label for="registrationNumber" class="meridian-label">
+                        Vehicle Registration Number <span class="required-star">*</span>
+                      </label>
+                      <input
+                        type="text"
+                        class="form-control meridian-control"
+                        id="registrationNumber"
+                        name="plate_number"
+                        placeholder="e.g. ABC-123"
+                        pattern="[A-Za-z0-9\-\s]{3,14}"
+                        required
+                      />
+                      <span class="field-hint">Matched automatically by LPR entry cameras.</span>
+                      <span class="validation-msg">Enter a valid plate number (3 to 14 alphanumeric characters).</span>
+                    </div>
+
+                    <!-- 6. Preferred Arrival Date -->
+                    <div class="col-12 col-md-6">
+                      <label for="arrivalDate" class="meridian-label">Preferred Arrival Date</label>
+                      <input
+                        type="date"
+                        class="form-control meridian-control"
+                        id="arrivalDate"
+                        name="arrival_date"
+                      />
+                    </div>
+
+                    <!-- 7. Estimated Stay Duration -->
+                    <div class="col-12 col-md-6">
+                      <label for="stayDuration" class="meridian-label">Estimated Stay Plan</label>
+                      <select class="form-select meridian-select" id="stayDuration" name="stay_duration">
+                        <option value="hourly">Hourly / Short Stay</option>
+                        <option value="daily_24h">24-Hour Daily Maximum</option>
+                        <option value="weekend">Weekend Sanctuary (Fri–Sun)</option>
+                        <option value="monthly_pass">Monthly Reserved Pass</option>
+                        <option value="fleet_contract">Corporate Fleet Account</option>
+                      </select>
+                    </div>
+
+                    <!-- 8. Inquiry Subject -->
+                    <div class="col-12">
+                      <label for="inquirySubject" class="meridian-label">
+                        Inquiry Subject <span class="required-star">*</span>
+                      </label>
+                      <select class="form-select meridian-select" id="inquirySubject" name="subject" required>
+                        <option value="" selected disabled>Choose inquiry category</option>
+                        <option value="slot_reservation">Slot Reservation</option>
+                        <option value="pricing">Pricing &amp; Monthly Pass</option>
+                        <option value="general_inquiry">General Inquiry</option>
+                        <option value="complaint">Service Complaint</option>
+                        <option value="other">Other</option>
+                      </select>
+                      <span class="validation-msg">Please choose an inquiry subject.</span>
+                    </div>
+
+                    <!-- 9. Concierge Add-On Preferences -->
+                    <div class="col-12">
+                      <span class="meridian-label">Optional Concierge Requests</span>
+                      <div class="row g-2 pt-1">
+                        <div class="col-12 col-sm-6">
+                          <div class="form-check meridian-check">
+                            <input class="form-check-input" type="checkbox" id="optEvCharger" name="ev_charger" value="yes" />
+                            <label class="form-check-label" for="optEvCharger">EV Charging Stall (22 kW / 150 kW)</label>
+                          </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                          <div class="form-check meridian-check">
+                            <input class="form-check-input" type="checkbox" id="optValet" name="valet_greet" value="yes" />
+                            <label class="form-check-label" for="optValet">Porte-Cochere Valet Reception</label>
+                          </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                          <div class="form-check meridian-check">
+                            <input class="form-check-input" type="checkbox" id="optHighClearance" name="high_clearance" value="yes" />
+                            <label class="form-check-label" for="optHighClearance">High-Clearance 3.2m Bay (Zone G)</label>
+                          </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                          <div class="form-check meridian-check">
+                            <input class="form-check-input" type="checkbox" id="optDetailing" name="detailing" value="yes" />
+                            <label class="form-check-label" for="optDetailing">Level B3 Concours Hand Wash</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 10. Message -->
+                    <div class="col-12">
+                      <label for="inquiryMessage" class="meridian-label">
+                        Message &amp; Vehicle Notes <span class="required-star">*</span>
+                      </label>
+                      <textarea
+                        class="form-control meridian-control"
+                        id="inquiryMessage"
+                        name="message"
+                        rows="4"
+                        minlength="12"
+                        placeholder="Share arrival window, EV connector type, roof-rack height, or fleet vehicle count..."
+                        required
+                      ></textarea>
+                      <span class="validation-msg">Please provide at least 12 characters describing your inquiry.</span>
+                    </div>
+
+                    <!-- Submit CTA -->
+                    <div class="col-12 pt-2">
+                      <button type="submit" class="btn btn-brass w-100">Send Concierge Inquiry</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Concierge Response Commitments -->
+          <div class="row g-4">
+            <div class="col-12 col-md-4">
+              <article class="card arch-card sla-card">
+                <div class="sla-card__metric tabular-nums">&lt; 2 Hours</div>
+                <h2 class="h5 mb-2">Reservation Confirmation</h2>
+                <p class="small mb-0">
+                  Individual bay holds, EV charging allocations, and oversized van permits are confirmed directly by
+                  our dispatch team within two hours.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-md-4">
+              <article class="card arch-card sla-card">
+                <div class="sla-card__metric tabular-nums">24 Hours</div>
+                <h2 class="h5 mb-2">Same-Day Urgent Dispatch</h2>
+                <p class="small mb-0">
+                  For immediate arrival within 60 minutes, call the North Porte-Cochere valet desk directly for
+                  real-time lane allocation.
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-md-4">
+              <article class="card arch-card sla-card">
+                <div class="sla-card__metric tabular-nums">Zero Fees</div>
+                <h2 class="h5 mb-2">Flexible Bay Modification</h2>
+                <p class="small mb-0">
+                  Adjust arrival windows, switch registration plates, or cancel scheduled holds up to two hours before
+                  entry at no penalty.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Architectural Footer -->
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <a class="brand-lockup mb-3" href="index.html">
+              <img class="brand-logo" src="images/logo.png" alt="" width="36" height="36" />
+              <span>Meridian Parking</span>
+            </a>
+            <p class="mt-2 mb-0">
+              Precision urban parking management and 24-hour concierge valet operations engineered for discerning
+              private motorists and commercial fleets.
+            </p>
+            <div class="footer-social" aria-label="Social channels">
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Concierge Desk on LinkedIn">IN</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking on Instagram">IG</a>
+              <a class="social-link" href="inquiry.html" aria-label="Meridian Parking Dispatch Updates">X</a>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-2">
+            <h2 class="footer-heading">Pages</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="rates.html">Rates &amp; Passes</a></li>
+              <li><a href="facility.html">Facility Directory</a></li>
+              <li><a href="guidelines.html">Guidelines Manual</a></li>
+              <li><a href="inquiry.html">Concierge Inquiry</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="footer-heading">Concierge Contact</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Address</span>
+                <span class="text-white">480 Meridian Plaza, Shahrah-e-Faisal, Karachi 75400</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">24/7 Valet Desk</span>
+                <a href="tel:+922135550194">+92 21 3555 0194</a>
+              </li>
+              <li>
+                <span class="footer-meta-label">Email</span>
+                <a href="mailto:concierge@meridianparking.com">concierge@meridianparking.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3">
+            <h2 class="footer-heading">Operating Schedule</h2>
+            <ul class="footer-meta-list">
+              <li>
+                <span class="footer-meta-label">Vehicle Entry &amp; Exit</span>
+                <span class="text-white">Open 24 Hours · 365 Days</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Valet Reception</span>
+                <span class="text-white">24/7 Attendant Coverage</span>
+              </li>
+              <li>
+                <span class="footer-meta-label">Commercial Fleet Desk</span>
+                <span class="text-white">Mon – Sat · 06:00 – 22:00</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+          <span>&copy; 2026 Meridian Parking Management. All rights reserved.</span>
+          <span>Climate-Controlled Urban Valet &amp; Bay Operations</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle via CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
