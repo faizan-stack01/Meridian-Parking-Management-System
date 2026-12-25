@@ -150,3 +150,136 @@ def assign_parking_slot():
 
 
 
+# vehicle_departure function
+
+def vehicle_departure():
+
+    print("\n===== VEHICLE DEPARTURE =====")
+
+    vehicle_number = input("Enter Vehicle Number: ").upper()
+
+    # Find active parking record
+    query = """
+    SELECT Parking_Records.record_id,
+           Parking_Records.slot_id,
+           Vehicles.vehicle_number,
+           Parking_Slots.slot_number
+    FROM Parking_Records
+    INNER JOIN Vehicles
+    ON Parking_Records.vehicle_id = Vehicles.vehicle_id
+    INNER JOIN Parking_Slots
+    ON Parking_Records.slot_id = Parking_Slots.slot_id
+    WHERE Vehicles.vehicle_number = %s
+    AND Parking_Records.exit_time IS NULL
+    """
+
+    cursor.execute(query, (vehicle_number,))
+    record = cursor.fetchone()
+
+    if not record:
+        print("\nVehicle Is Not Currently Parked!")
+        return
+
+    record_id = record[0]
+    slot_id = record[1]
+    slot_number = record[3]
+
+    print("\nVehicle Found!")
+    print("Vehicle Number:", vehicle_number)
+    print("Parking Slot:", slot_number)
+
+    # Manually enter parking hours
+    parking_hours = float(input("\nEnter Parking Hours: "))
+
+    if parking_hours <= 0:
+        print("Invalid Parking Hours!")
+        return
+
+    rate_per_hour = 50
+
+    total_charges = parking_hours * rate_per_hour
+
+    print("\n===== PARKING BILL =====")
+    print("Parking Hours:", parking_hours)
+    print("Rate Per Hour: Rs.", rate_per_hour)
+    print("Total Charges: Rs.", total_charges)
+
+    try:
+        # Update parking record
+        cursor.execute(
+            """
+            UPDATE Parking_Records
+            SET exit_time = NOW(),
+                parking_hours = %s,
+                parking_charge = %s
+            WHERE record_id = %s
+            """,
+            (parking_hours, total_charges, record_id)
+        )
+
+        # Make slot available again
+        cursor.execute(
+            """
+            UPDATE Parking_Slots
+            SET status = 'Available'
+            WHERE slot_id = %s
+            """,
+            (slot_id,)
+        )
+
+        db.commit()
+
+        print("\nVehicle Departure Successful!")
+        print("Parking Slot", slot_number, "is now Available.")
+
+    except Exception as e:
+        db.rollback()
+        print("\nError:", e)
+
+# vehicle_departure()
+
+
+# view_parking_records function
+
+
+def view_parking_records():
+
+    print("\n===== PARKING RECORDS =====")
+
+    query = """
+    SELECT
+        Vehicles.vehicle_number,
+        Vehicles.owner_name,
+        Parking_Slots.slot_number,
+        Parking_Records.entry_time,
+        Parking_Records.exit_time,
+        Parking_Records.parking_hours,
+        Parking_Records.parking_charge
+    FROM Parking_Records
+    INNER JOIN Vehicles
+    ON Parking_Records.vehicle_id = Vehicles.vehicle_id
+    INNER JOIN Parking_Slots
+    ON Parking_Records.slot_id = Parking_Slots.slot_id
+    ORDER BY Parking_Records.record_id DESC
+    """
+
+    cursor.execute(query)
+    records = cursor.fetchall()
+
+    if records:
+        for record in records:
+            print("\n------------------------------")
+            print("Vehicle Number:", record[0])
+            print("Owner Name:", record[1])
+            print("Parking Slot:", record[2])
+            print("Entry Time:", record[3])
+            print("Exit Time:", record[4])
+            print("Parking Hours:", record[5])
+            print("Parking Charges: Rs.", record[6])
+
+            if record[4] is None:
+                print("Status: Currently Parked")
+            else:
+                print("Status: Completed")
+    else:
+        print("\nNo Parking Records Found!")
