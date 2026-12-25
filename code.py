@@ -1,5 +1,5 @@
 from connection import db,cursor 
-
+import matplotlib.pyplot as plt
 
 # Register function 
 
@@ -287,6 +287,47 @@ def view_parking_records():
         print("\nNo Parking Records Found!")
 
 
+# Ai Chart
+
+def show_vehicle_chart():
+
+    query = """
+    SELECT Vehicles.vehicle_type, COUNT(*)
+    FROM Parking_Records
+    INNER JOIN Vehicles
+    ON Parking_Records.vehicle_id = Vehicles.vehicle_id
+    WHERE Parking_Records.exit_time IS NULL
+    GROUP BY Vehicles.vehicle_type
+    """
+
+    cursor.execute(query)
+    records = cursor.fetchall()
+
+    vehicle_counts = {
+        "Car": 0,
+        "Bike": 0,
+        "Van": 0
+    }
+
+    for record in records:
+        vehicle_counts[record[0]] = record[1]
+
+    vehicle_types = ["Cars", "Motorcycles", "Vans"]
+
+    counts = [
+        vehicle_counts["Car"],
+        vehicle_counts["Bike"],
+        vehicle_counts["Van"]
+    ]
+
+    plt.bar(vehicle_types, counts)
+
+    plt.title("Currently Parked Vehicles by Type")
+    plt.xlabel("Vehicle Types")
+    plt.ylabel("Number of Vehicles")
+
+    plt.show()
+
 
 # MAIN MENU function
 
@@ -329,3 +370,4 @@ def main_menu():
             print("Invalid Choice!")
 
 main_menu() 
+show_vehicle_chart()
