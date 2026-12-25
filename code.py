@@ -29,3 +29,33 @@ def register_vehicle():
     except Exception as e:
         db.rollback()
         print("Error:", e)
+
+
+
+
+
+
+def check_available_slots():
+
+    print("\n===== AVAILABLE PARKING SLOTS =====")
+
+    query = """
+    SELECT slot_id, slot_number, slot_type
+    FROM Parking_Slots
+    WHERE status = 'Available'
+    """
+
+    cursor.execute(query)
+    slots = cursor.fetchall()
+
+    if slots:
+        print("\nID\tSlot Number\tVehicle Type")
+        print("------------------------------------")
+
+        for slot in slots:
+            print(f"{slot[0]}\t{slot[1]}\t\t{slot[2]}")
+
+        print("\nTotal Available Slots:", len(slots))
+
+    else:
+        print("\nSorry! No Parking Slots Available.")
