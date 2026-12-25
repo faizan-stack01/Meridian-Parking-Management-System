@@ -236,7 +236,9 @@ def vehicle_departure():
         db.rollback()
         print("\nError:", e)
 
-# vehicle_departure()
+
+
+
 
 
 # view_parking_records function
@@ -283,3 +285,47 @@ def view_parking_records():
                 print("Status: Completed")
     else:
         print("\nNo Parking Records Found!")
+
+
+
+# MAIN MENU function
+
+
+def main_menu():
+
+    choice = ""
+
+    while choice != "6":
+
+        print("\n===== MERIDIAN PARKING MANAGEMENT =====")
+        print("1. Register Vehicle")
+        print("2. Check Available Slots")
+        print("3. Assign Parking Slot")
+        print("4. Vehicle Departure")
+        print("5. View Parking Records")
+        print("6. Exit")
+
+        choice = input("\nEnter Your Choice: ")
+
+        if choice == "1":
+            register_vehicle()
+
+        elif choice == "2":
+            check_available_slots()
+
+        elif choice == "3":
+            assign_parking_slot()
+
+        elif choice == "4":
+            vehicle_departure()
+
+        elif choice == "5":
+            view_parking_records()
+
+        elif choice == "6":
+            print("Thank You for Using Meridian Parking!")
+
+        else:
+            print("Invalid Choice!")
+
+main_menu() 
