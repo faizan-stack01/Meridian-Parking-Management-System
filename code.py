@@ -8,8 +8,8 @@ def register_vehicle():
     print("\n  VEHICLE REGISTRATION ")
 
     owner_name = input("Enter Owner Name: ")
-    vehicle_number = input("Enter Vehicle Number: ").upper()
-    vehicle_type = input("Enter Vehicle Type (Car/Bike/Van): ")
+    vehicle_number = input("Enter Vehicle Number: ").strip().upper()
+    vehicle_type = input("Enter Vehicle Type (Car/Bike/Van): ").strip().capitalize()
     phone = input("Enter Phone Number: ")
 
     query = """
@@ -69,7 +69,7 @@ def assign_parking_slot():
 
     print("\n===== ASSIGN PARKING SLOT =====")
 
-    vehicle_number = input("Enter Vehicle Number: ").upper()
+    vehicle_number = input("Enter Vehicle Number: ").strip().upper()
 
     # Check vehicle in database
     cursor.execute(
